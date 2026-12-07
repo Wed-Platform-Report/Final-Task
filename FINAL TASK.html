@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لغة JavaScript ودورها في تطبيقات الإنترنت</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #222;
+    margin: 0;
+    padding: 0;
+    line-height: 1.9;
+}
+header {
+    background: linear-gradient(135deg, #1a3a5f, #0f2440);
+    color: white;
+    text-align: center;
+    padding: 35px 20px 25px;
+    border-bottom: 6px solid #f7df1e;
+}
+header h1 { font-size: 32px; margin: 0 0 12px; }
+header h1 span { color: #f7df1e; }
+header p { font-size: 17px; margin: 4px 0; }
+.badge {
+    display: inline-block;
+    background: #f7df1e;
+    color: #1a3a5f;
+    font-weight: bold;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+button {
+    background-color: #f7df1e;
+    color: #1a3a5f;
+    border: none;
+    padding: 12px 22px;
+    margin: 12px 5px 5px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button.secondary { background-color: white; color: #1a3a5f; }
+button:hover { opacity: 0.9; transform: scale(1.02); }
+#welcomeMsg {
+    font-size: 19px;
+    font-weight: bold;
+    color: #f7df1e;
+    min-height: 28px;
+    margin: 10px 0 0;
+}
+.container { max-width: 900px; margin: 25px auto; padding: 0 15px; }
+.card {
+    background: white;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    border-top: 4px solid #1a3a5f;
+}
+h2 { color: #1a3a5f; font-size: 25px; border-bottom: 2px solid #f7df1e; padding-bottom: 8px; margin-top: 0; }
+h3 { color: #2a6cb6; font-size: 20px; margin-top: 20px; }
+p { font-size: 17px; text-align: justify; }
+img { width: 100%; max-width: 520px; display: block; margin: 18px auto; border-radius: 12px; border: 3px solid #f7df1e; }
+table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+th { background-color: #1a3a5f; color: white; padding: 13px; font-size: 16px; }
+td { padding: 12px; border: 1px solid #ddd; text-align: center; font-size: 16px; }
+tr:nth-child(even) { background-color: #f2f4f7; }
+ul { padding-right: 20px; }
+ul li { margin-bottom: 10px; font-size: 17px; }
+a { color: #2a6cb6; font-weight: bold; text-decoration: none; }
+a:hover { text-decoration: underline; }
+footer { text-align: center; padding: 20px; background-color: #1a3a5f; color: white; font-size: 15px; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>لغة <span>JavaScript</span> ودورها في تطبيقات الإنترنت</h1>
+    <p><strong>الاسم:</strong> ريان عوض السيد محمد الباز</p>
+    <p><strong>الرقم الجامعي:</strong> 2503529</p>
+    <p><strong>المقرر:</strong> تطبيقات الإنترنت والمنصات الإلكترونية</p>
+    <div class="badge">Final Task - CSS & JavaScript</div>
+    <br>
+    <button id="welcomeBtn">اضغط هنا للترحيب 👋</button>
+    <button id="colorBtn" class="secondary">تغيير لون الخلفية 🎨</button>
+    <button id="toggleBtn" class="secondary">إظهار / إخفاء الجدول 👁️</button>
+    <p id="welcomeMsg"></p>
+</header>
+
+<main class="container">
+
+    <section class="card">
+        <h2>المقدمة</h2>
+        <p>
+            تعتبر لغة <strong>JavaScript</strong> من أهم لغات البرمجة في العصر الحديث، فهي اللغة المسؤولة عن تحويل صفحات الويب من صفحات ثابتة إلى صفحات تفاعلية وحيوية.
+            بدأ استخدامها في عام <strong>1995</strong>، وأصبحت اليوم تعمل في جميع المتصفحات وتستخدم في تطوير المواقع والتطبيقات.
+        </p>
+        <img src="image.jpg" alt="شعار لغة JavaScript">
+        <p style="text-align:center; color:#666; font-size:14px;">صورة توضيحية: شعار لغة JavaScript</p>
+    </section>
+
+    <section class="card">
+        <h2>عرض الموضوع</h2>
+        <h3>أولاً: ما هي لغة JavaScript؟</h3>
+        <p>
+            هي لغة برمجة عالية المستوى، تعمل داخل المتصفح مباشرة بدون الحاجة إلى برامج إضافية.
+            تستخدم لإضافة الحركة والتفاعل، مثل القوائم المنسدلة، وعرض الرسائل التنبيهية، والتحقق من البيانات قبل إرسالها.
+        </p>
+        <h3>ثانياً: استخدامات JavaScript</h3>
+        <p>
+            تستخدم <strong>JavaScript</strong> في تطوير واجهات المواقع، وتطبيقات الهاتف، والألعاب البسيطة، كما أنها تعمل مع تقنيات حديثة مثل <b>React</b> و <b>Node.js</b>.
+            لذلك أصبح تعلمها أساسياً لأي طالب في مجال تطبيقات الإنترنت.
+        </p>
+        <h3>ثالثاً: لماذا تعتبر JavaScript مهمة؟</h3>
+        <p>
+            لأنها تربط بين الشكل والتفاعل، فبدونها تكون الصفحة مجرد نصوص وصور ثابتة، أما بها فيستطيع المستخدم الضغط والتنقل والتفاعل مع الموقع بشكل حي ومباشر.
+        </p>
+    </section>
+
+    <section class="card" id="tableSection">
+        <h2>جدول مقارنة بين لغات الويب</h2>
+        <table>
+            <tr>
+                <th>اللغة</th>
+                <th>الوظيفة الأساسية</th>
+                <th>مثال على استخدامها</th>
+            </tr>
+            <tr>
+                <td><strong>HTML</strong></td>
+                <td>بناء هيكل الصفحة</td>
+                <td>العناوين والفقرات والصور</td>
+            </tr>
+            <tr>
+                <td><strong>CSS</strong></td>
+                <td>تنسيق وتلوين الصفحة</td>
+                <td>الألوان والخطوط والتصميم</td>
+            </tr>
+            <tr>
+                <td><strong>JavaScript</strong></td>
+                <td>إضافة التفاعل والحركة</td>
+                <td>الأزرار والقوائم والتحقق من النماذج</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="card">
+        <h2>المراجع</h2>
+        <ul>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">موقع MDN - شرح JavaScript</a></li>
+            <li><a href="https://www.w3schools.com/js/">موقع W3Schools - تعلم JavaScript</a></li>
+            <li><a href="https://javascript.info/">موقع JavaScript.info</a></li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>تم إنشاء هذه الصفحة بواسطة ريان عوض السيد محمد الباز - الرقم الجامعي 2503529</p>
+</footer>
+
+<script>
+// 1 - زر الترحيب - مطلوب أس
